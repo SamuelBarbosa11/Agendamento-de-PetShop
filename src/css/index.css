@@ -1,0 +1,331 @@
+@import url(global.css);
+
+.logo {
+	position: fixed;
+	left: 0;
+	top: 0;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	width: 9.6rem;
+	height: 3.125rem;
+	gap: 0.25rem;
+
+	background-color: #2e2c30;
+	border-bottom-right-radius: 0.75rem;
+
+	& h1 {
+		font: var(--logo);
+		text-transform: uppercase;
+		color: var(--background-brand);
+	}
+}
+
+main {
+	width: 45rem;
+	margin-inline: auto;
+	margin-block: 4rem;
+}
+
+& .calendar {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 3rem;
+	margin-left: auto;
+
+	border: 1px solid var(--border-primary);
+	border-radius: 0.5rem;
+	padding-inline: 0.75rem;
+
+	& input[type="date"] {
+		font: var(--input);
+		text-align: center;
+		background-color: transparent;
+		color: var(--content-secondary);
+		border: none;
+
+		&::-webkit-calendar-picker-indicator {
+			cursor: pointer;
+			background: url("../assets/arrow-down-icon.svg") no-repeat;
+		}
+	}
+
+	&::before {
+		content: "";
+		display: inline-block;
+		width: 1.25rem;
+		height: 1.25rem;
+		background: url(../assets/Calendar-icon.svg) no-repeat;
+		background-size: contain;
+		vertical-align: middle;
+	}
+}
+
+.intro-wrapper {
+	display: flex;
+	align-items: center;
+	gap: 0.75rem;
+	margin-bottom: 2rem;
+
+	& .intro {
+		& h1 {
+			font: var(--title);
+			color: var(--content-primary);
+			margin-bottom: 0.25rem;
+		}
+
+		& p {
+			font: var(--p-md);
+			color: var(--content-secondary);
+		}
+	}
+}
+
+.periods {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+
+	& .period {
+		background-color: var(--background-tertiary);
+		border-radius: 0.625rem;
+
+		& header {
+			display: flex;
+			margin-inline: 1.25rem;
+			padding-block: 0.75rem;
+
+			& div:first-child {
+				display: flex;
+				margin-right: auto;
+				gap: 0.75rem;
+			}
+
+			& h1 {
+				font: var(--label-lg);
+				color: var(--content-primary);
+			}
+
+			& .hours {
+				font: var(--label-lg);
+				color: var(--content-secondary);
+			}
+		}
+
+		& .schedule {
+			display: flex;
+			align-items: center;
+			gap: 1rem;
+
+			height: 3rem;
+			margin-inline: 1.25rem;
+			padding-inline: 0.75rem 1.25rem;
+			margin-block: 1.25rem;
+
+			& .time {
+				font: var(--label-md);
+				color: var(--content-primary);
+			}
+
+			& .name {
+				font: var(--p-sm);
+				color: var(--content-secondary);
+
+				width: 12.1875rem;
+
+				& strong {
+					font: var(--label-sm);
+					color: var(--content-primary);
+				}
+			}
+
+			& .category {
+				font: var(--p-sm);
+				color: var(--content-secondary);
+
+				width: 12.1875rem;
+			}
+
+			& button.delete-schedule {
+				all: unset;
+				font: var(--p-sm);
+				color: var(--content-tertiary);
+				cursor: pointer;
+
+				&:hover {
+					text-decoration: underline;
+					color: var(--content-primary);
+				}
+			}
+		}
+	}
+}
+
+.button-schedule {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	font: var(--label-lg);
+	text-transform: uppercase;
+	color: #050505;
+
+	background-color: var(--content-brand);
+	border: none;
+	border-radius: 0.5rem;
+
+	cursor: pointer;
+	transition:
+		background-color 0.25s ease-in-out,
+		box-shadow 0.5s ease-in-out;
+	&:hover {
+		background-color: var(--background-highlights);
+		box-shadow: 0px 0px 40px rgba(146, 130, 250, 0.3);
+	}
+
+	&#new-schedule {
+		position: fixed;
+		right: 2rem;
+		bottom: 2rem;
+
+		width: 13.75rem;
+		height: 3.125rem;
+	}
+
+	&#to-schedule {
+		width: 7.7rem;
+		height: 3rem;
+	}
+}
+
+.new-schedule {
+	position: fixed;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+
+	width: 29.8125rem;
+	height: 44.75rem;
+
+	padding: 2.5rem;
+	background-color: var(--background-tertiary);
+	border-radius: 0.75rem;
+
+	& header {
+		margin-bottom: 1.75rem;
+
+		& h1 {
+			font: var(--title);
+			color: var(--content-primary);
+			margin-bottom: 0.25rem;
+		}
+
+		& p {
+			font: var(--p-md);
+			color: var(--content-secondary);
+		}
+	}
+
+	& .input-wrapper {
+		width: 100%;
+
+		& label {
+			display: block;
+			font: var(--label-md);
+			color: var(--content-primary);
+			margin-bottom: 0.25rem;
+		}
+
+		& .input {
+			display: flex;
+			height: 3rem;
+			border: 1px solid var(--border-primary);
+			border-radius: 0.5rem;
+			padding: 0.75rem;
+			margin-bottom: 1rem;
+
+			&::before {
+				content: "";
+				display: inline-block;
+				width: 1.25rem;
+				height: 1.25rem;
+				background-size: contain;
+				margin-right: 0.5rem;
+				vertical-align: middle;
+			}
+
+			&:has(input[name="tutor-name"]) {
+				&::before {
+					background: url(../assets/User-icon.svg) no-repeat;
+				}
+			}
+
+			&:has(input[name="pet-name"]) {
+				&::before {
+					background: url(../assets/Pet-Paw-icon.svg) no-repeat;
+				}
+			}
+
+			&:has(input[name="telefone"]) {
+				&::before {
+					background: url(../assets/Telephone-icon.svg) no-repeat;
+				}
+			}
+
+			&:has(select[name="time"]) {
+				&::before {
+					background: url(../assets/Clock-icon.svg) no-repeat;
+                    width: 1.5rem;
+				}
+			}
+		}
+
+		& input,
+		textarea,
+		select {
+			width: 100%;
+			height: 100%;
+
+			font: var(--input);
+			color: var(--content-primary);
+
+			border: none;
+			background-color: transparent;
+
+			overflow-y: hidden;
+		}
+
+		& select {
+			cursor: pointer;
+			color: var(--content-secondary);
+
+			appearance: none;
+			-webkit-appearance: none;
+			-moz-appearance: none;
+
+			background: url("../assets/Arrow-down-icon.svg") no-repeat center right;
+		}
+
+		& textarea {
+			resize: none;
+			border: 1px solid var(--border-primary);
+			border-radius: 0.5rem;
+			padding: 0.75rem;
+		}
+
+		& div.calendar input {
+			color: var(--content-secondary);
+		}
+	}
+
+	& #to-schedule {
+		margin-left: auto;
+	}
+
+	& .flex {
+		gap: 1rem;
+	}
+}
