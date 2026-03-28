@@ -1,0 +1,21 @@
+{
+  "schedules": [
+    {
+      "id": "YVTxN7p6trY",
+      "tutorName": "Samuel",
+      "petName": "Mel",
+      "telephone": "94358702345",
+      "description": "Tosa",
+      "when": "2026-03-27T13:00:00.000Z"
+    },
+    {
+      "id": "3e6pEZm8LvQ",
+      "tutorName": "Samuel",
+      "petName": "Mel",
+      "telephone": "94358702345",
+      "description": "carinho",
+      "when": "2026-03-27T23:00:00.000Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

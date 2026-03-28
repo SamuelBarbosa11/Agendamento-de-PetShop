@@ -1,5 +1,3 @@
-@import url(global.css);
-
 .logo {
 	position: fixed;
 	left: 0;
@@ -130,7 +128,7 @@ main {
 				color: var(--content-primary);
 			}
 
-			& .name {
+			& .namess {
 				font: var(--p-sm);
 				color: var(--content-secondary);
 
@@ -198,134 +196,5 @@ main {
 	&#to-schedule {
 		width: 7.7rem;
 		height: 3rem;
-	}
-}
-
-.new-schedule {
-	position: fixed;
-	top: 50%;
-	left: 50%;
-	transform: translate(-50%, -50%);
-
-	width: 29.8125rem;
-	height: 44.75rem;
-
-	padding: 2.5rem;
-	background-color: var(--background-tertiary);
-	border-radius: 0.75rem;
-
-	& header {
-		margin-bottom: 1.75rem;
-
-		& h1 {
-			font: var(--title);
-			color: var(--content-primary);
-			margin-bottom: 0.25rem;
-		}
-
-		& p {
-			font: var(--p-md);
-			color: var(--content-secondary);
-		}
-	}
-
-	& .input-wrapper {
-		width: 100%;
-
-		& label {
-			display: block;
-			font: var(--label-md);
-			color: var(--content-primary);
-			margin-bottom: 0.25rem;
-		}
-
-		& .input {
-			display: flex;
-			height: 3rem;
-			border: 1px solid var(--border-primary);
-			border-radius: 0.5rem;
-			padding: 0.75rem;
-			margin-bottom: 1rem;
-
-			&::before {
-				content: "";
-				display: inline-block;
-				width: 1.25rem;
-				height: 1.25rem;
-				background-size: contain;
-				margin-right: 0.5rem;
-				vertical-align: middle;
-			}
-
-			&:has(input[name="tutor-name"]) {
-				&::before {
-					background: url(../assets/User-icon.svg) no-repeat;
-				}
-			}
-
-			&:has(input[name="pet-name"]) {
-				&::before {
-					background: url(../assets/Pet-Paw-icon.svg) no-repeat;
-				}
-			}
-
-			&:has(input[name="telefone"]) {
-				&::before {
-					background: url(../assets/Telephone-icon.svg) no-repeat;
-				}
-			}
-
-			&:has(select[name="time"]) {
-				&::before {
-					background: url(../assets/Clock-icon.svg) no-repeat;
-                    width: 1.5rem;
-				}
-			}
-		}
-
-		& input,
-		textarea,
-		select {
-			width: 100%;
-			height: 100%;
-
-			font: var(--input);
-			color: var(--content-primary);
-
-			border: none;
-			background-color: transparent;
-
-			overflow-y: hidden;
-		}
-
-		& select {
-			cursor: pointer;
-			color: var(--content-secondary);
-
-			appearance: none;
-			-webkit-appearance: none;
-			-moz-appearance: none;
-
-			background: url("../assets/Arrow-down-icon.svg") no-repeat center right;
-		}
-
-		& textarea {
-			resize: none;
-			border: 1px solid var(--border-primary);
-			border-radius: 0.5rem;
-			padding: 0.75rem;
-		}
-
-		& div.calendar input {
-			color: var(--content-secondary);
-		}
-	}
-
-	& #to-schedule {
-		margin-left: auto;
-	}
-
-	& .flex {
-		gap: 1rem;
 	}
 }

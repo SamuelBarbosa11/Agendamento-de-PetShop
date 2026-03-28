@@ -1,183 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<head>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agendamento de petshop</title>
-    <link rel="shortcut icon" href="src/assets/Logo.svg" type="image/x-icon">
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Agendamento de petshop</title>
+		<link rel="shortcut icon" href="src/assets/Logo.svg" type="image/x-icon" />
 
-    <link rel="stylesheet" href="src/css/index.css">
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<div class="logo">
+			<img src="src/assets/Logo.svg" alt="Logo" />
+			<h1>mundo pet</h1>
+		</div>
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
-</head>
-<body>
-    <div class="logo">
-        <img src="src/assets/Logo.svg" alt="Logo">
-        <h1>mundo pet</h1>
-    </div>
+		<main>
+			<div class="intro-wrapper">
+				<div class="intro">
+					<h1>Sua agenda</h1>
+					<p>
+						Aqui você pode ver todos os clientes e serviços agendados para hoje.
+					</p>
+				</div>
+				<div class="calendar">
+					<input type="date" name="date" id="date" />
+				</div>
+			</div>
 
-    <main>
-        <div class="intro-wrapper">
-            <div class="intro">
-                <h1>Sua agenda</h1>
-                <p>Aqui você pode ver todos os clientes e serviços agendados para hoje.</p>
-            </div>
-            <div class="calendar">
-                <input type="date">
-            </div>
-        </div>
+			<div class="periods">
+				<section class="period">
+					<header>
+						<div>
+							<img src="src/assets/Morning-icon.svg" alt="Morning icon" />
+							<h1>Manhã</h1>
+						</div>
+						<div class="hours">09h-12h</div>
+					</header>
 
-        <div class="periods">
-            <div class="period morning">
-                <header>
-                    <div>
-                        <img src="src/assets/Morning-icon.svg" alt="Morning icon">
-                        <h1>Manhã</h1>
-                    </div>
-                    <div class="hours">09h-12h</div>
-                </header>
+					<div class="divider"></div>
 
-                <div class="divider"></div>
+					<ul id="period-morning">
+						<li class="schedule">
+							<h2 class="time">09:00</h2>
+							<p class="names">
+								<strong class="pet-name">Thor</strong>
+								/ Fernanda Costa
+							</p>
+							<div class="category">Vacinação</div>
+							<button class="delete-schedule">Remover Agendamento</button>
+						</li>
 
-                <div class="schedule">
-                    <h2 class="time">09:00</h2>
-                    <p class="name">
-                        <strong class="first-name">Thor</strong>
-                        / Fernanda Costa
-                    </p>
-                    <div class="category">Vacinação</div>
-                    <button class="delete-schedule">Remover Agendamento</button>
-                </div>
+						<li class="schedule">
+							<h2 class="time">09:00</h2>
+							<p class="names">
+								<strong class="pet-name">Thor</strong>
+								/ Fernanda Costa
+							</p>
+							<div class="category">Vacinação</div>
+							<button class="delete-schedule">Remover Agendamento</button>
+						</li>
+					</ul>
+				</section>
 
-                <div class="schedule">
-                    <h2 class="time">09:00</h2>
-                    <p class="name">
-                        <strong class="first-name">Thor</strong>
-                        / Fernanda Costa
-                    </p>
-                    <div class="category">Vacinação</div>
-                    <button class="delete-schedule">Remover Agendamento</button>
-                </div>
-            </div>
+				<section class="period">
+					<header>
+						<div>
+							<img src="src/assets/Afternoon-icon.svg" alt="Afternoon icon" />
+							<h1>Tarde</h1>
+						</div>
+						<div class="hours">13h-18h</div>
+					</header>
 
-            <div class="period afternoon">
-                <header>
-                    <div>
-                        <img src="src/assets/Afternoon-icon.svg" alt="Afternoon icon">
-                        <h1>Tarde</h1>
-                    </div>
-                    <div class="hours">13h-18h</div>
-                </header>
+					<div class="divider"></div>
 
-                <div class="divider"></div>
+					<ul id="period-afternoon">
+						<li class="schedule">
+							<h2 class="time">13:00</h2>
+							<p class="names">
+								<strong class="pet-name">Mel</strong>
+								/ João Souza
+							</p>
+							<div class="category">Corte de Unhas</div>
+							<button class="delete-schedule">Remover Agendamento</button>
+						</li>
+					</ul>
+				</section>
 
-                <div class="schedule">
-                    <h2 class="time">13:00</h2>
-                    <p class="name">
-                        <strong class="first-name">Mel</strong>
-                        / João Souza
-                    </p>
-                    <div class="category">Corte de Unhas</div>
-                    <button class="delete-schedule">Remover Agendamento</button>
-                </div>
-            </div>
+				<section class="period">
+					<header>
+						<div>
+							<img src="src/assets/Night-icon.svg" alt="Night icon" />
+							<h1>Noite</h1>
+						</div>
+						<div class="hours">19h-21h</div>
+					</header>
 
-            <div class="period night">
-                <header>
-                    <div>
-                        <img src="src/assets/Morning-icon.svg" alt="Morning icon">
-                        <h1>Noite</h1>
-                    </div>
-                    <div class="hours">19h-21h</div>
-                </header>
+					<div class="divider"></div>
 
-                <div class="divider"></div>
+					<ul id="period-night">
+						<li class="schedule">
+							<h2 class="time">20:00</h2>
+							<p class="names">
+								<strong class="pet-name">Max</strong>
+								/ Camila
+							</p>
+							<div class="category">Dentista</div>
+							<button class="delete-schedule">Remover Agendamento</button>
+						</li>
+					</ul>
+				</section>
+			</div>
+		</main>
 
-                <div class="schedule">
-                    <h2 class="time">20:00</h2>
-                    <p class="name">
-                        <strong class="first-name">Max</strong>
-                        / Camila
-                    </p>
-                    <div class="category">Dentista</div>
-                    <button class="delete-schedule">Remover Agendamento</button>
-                </div>
-            </div>
-        </div>
-    </main>
+		<div class="new-schedule hidden">
+			<header>
+				<h1>Agende um atendimento</h1>
+				<p>Preencha os dados do cliente para realizar o agendamento:</p>
+			</header>
 
-    <div class="new-schedule hidden">
-        <header>
-            <h1>Agende um atendimento</h1>
-            <p>Preencha os dados do cliente para realizar o agendamento:</p>
-        </header>
+			<form id="form-new-schedule">
+				<div class="input-wrapper">
+					<label for="tutor-name">Nome do tutor</label>
+					<div class="input">
+						<input
+							type="text"
+							id="tutor-name"
+							name="tutor-name"
+							placeholder="Samuel Barbosa"
+							required
+						/>
+					</div>
+				</div>
 
-        <form>
-            <div class="input-wrapper">
-                <label for="tutor-name">Nome do tutor</label>
-                <div class="input">
-                    <input type="text" id="tutor-name" name="tutor-name" placeholder="Samuel Barbosa" required>
-                </div>
-            </div>
+				<div class="input-wrapper">
+					<label for="pet-name">Nome do pet</label>
+					<div class="input">
+						<input
+							type="text"
+							id="pet-name"
+							name="pet-name"
+							placeholder="Tom"
+							required
+						/>
+					</div>
+				</div>
 
-            <div class="input-wrapper">
-                <label for="pet-name">Nome do pet</label>
-                <div class="input">
-                    <input type="text" id="pet-name" name="pet-name" placeholder="Tom" required>
-                </div>
-            </div>
+				<div class="input-wrapper">
+					<label for="telefone">Telefone</label>
+					<div class="input">
+						<input
+							type="tel"
+							id="telefone"
+							name="telefone"
+							placeholder="(00) 0 0000-0000"
+							required
+						/>
+					</div>
+				</div>
 
-            <div class="input-wrapper">
-                <label for="telefone">Telefone</label>
-                <div class="input">
-                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 0 0000-0000" required>
-                </div>
-            </div>
+				<div class="input-wrapper">
+					<label for="description">Descrição do serviço</label>
+					<textarea
+						id="description"
+						name="description"
+						placeholder="Banho e tosa"
+						rows="3"
+						required
+					></textarea>
+				</div>
 
-            <div class="input-wrapper">
-                <label for="description">Descrição do serviço</label>
-                <textarea id="description" name="description" placeholder="Banho e tosa" rows="3" required></textarea>
-            </div>
+				<div class="flex">
+					<div class="input-wrapper">
+						<label for="new-schedule-date">Data</label>
+						<div class="calendar">
+							<input
+								type="date"
+								name="new-schedule-date"
+								id="new-schedule-date"
+								required
+							/>
+						</div>
+					</div>
 
-            <div class="flex">
-                <div class="input-wrapper">
-                    <label for="date">Data</label>
-                    <div class="calendar">
-                        <input type="date">
-                    </div>
-                </div>
+					<div class="input-wrapper">
+						<label for="time">Hora</label>
+						<div class="input">
+							<select id="time" name="time" required>
+								<option value="09:00">09:00</option>
+								<option value="10:00">10:00</option>
+								<option value="11:00">11:00</option>
+								<option value="14:00">14:00</option>
+								<option value="15:00">15:00</option>
+								<option value="16:00">16:00</option>
+								<option value="17:00">17:00</option>
+								<option value="18:00">18:00</option>
+								<option value="19:00">19:00</option>
+								<option value="20:00">20:00</option>
+								<option value="21:00">21:00</option>
+							</select>
+						</div>
+					</div>
+				</div>
 
-                <div class="input-wrapper">
-                    <label for="time">Hora</label>
-                    <div class="input">
-                        <select id="time" name="time" required>
-                            <option value="09:00">09:00</option>
-                            <option value="10:00">10:00</option>
-                            <option value="11:00">11:00</option>
-                            <option value="14:00">14:00</option>
-                            <option value="15:00">15:00</option>
-                            <option value="16:00">16:00</option>
-                            <option value="17:00">17:00</option>
-                            <option value="18:00">18:00</option>
-                            <option value="19:00">19:00</option>
-                            <option value="20:00">20:00</option>
-                            <option value="21:00">21:00</option>
-                        </select>
-                    </div>
-                </div>
-            </div>
+				<button class="button-schedule" id="to-schedule">agendar</button>
+			</form>
+		</div>
 
-            <button class="button-schedule" id="to-schedule">agendar</button>
-        </form>
-    </div>
-
-    <button class="button-schedule" id="new-schedule">novo agendamento</button>
-
-    <script src="src/index.js"></script>
-</body>
+		<button class="button-schedule" id="new-schedule">novo agendamento</button>
+	</body>
 </html>
