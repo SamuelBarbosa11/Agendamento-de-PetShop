@@ -35,9 +35,11 @@ export function scheduleShow({ dailySchedules }) {
 			const category = document.createElement("div");
 			category.classList.add("category");
 
+			const categorySize = window.innerWidth < 1280 ? 20 : 50;
+
 			const descriptionText =
-				schedule.description.length > 50
-					? schedule.description.slice(0, 50) + "..."
+				schedule.description.length > categorySize
+					? schedule.description.slice(0, categorySize) + "..."
 					: schedule.description;
 			category.textContent = descriptionText;
 

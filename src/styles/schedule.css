@@ -27,41 +27,6 @@ main {
 	margin-block: 4rem;
 }
 
-& .calendar {
-	display: flex;
-	justify-content: center;
-	align-items: center;
-	height: 3rem;
-	margin-left: auto;
-
-	border: 1px solid var(--border-primary);
-	border-radius: 0.5rem;
-	padding-inline: 0.75rem;
-
-	& input[type="date"] {
-		font: var(--input);
-		text-align: center;
-		background-color: transparent;
-		color: var(--content-secondary);
-		border: none;
-
-		&::-webkit-calendar-picker-indicator {
-			cursor: pointer;
-			background: url("../assets/arrow-down-icon.svg") no-repeat;
-		}
-	}
-
-	&::before {
-		content: "";
-		display: inline-block;
-		width: 1.25rem;
-		height: 1.25rem;
-		background: url(../assets/Calendar-icon.svg) no-repeat;
-		background-size: contain;
-		vertical-align: middle;
-	}
-}
-
 .intro-wrapper {
 	display: flex;
 	align-items: center;
@@ -196,5 +161,41 @@ main {
 	&#to-schedule {
 		width: 7.7rem;
 		height: 3rem;
+	}
+}
+
+@media (width < 80em) {
+	main {
+		width: 21.875rem;
+	}
+
+	.intro-wrapper {
+		display: initial;
+	}
+
+	.calendar {
+		width: 12rem;
+		margin-left: 0;
+		margin-block: .75rem 2rem;
+	}
+
+	.periods .period .schedule {
+		height: 4rem;
+		flex-wrap: wrap;
+
+		position: relative;
+		& button.delete-schedule {
+			position: absolute;
+			right: 0.75rem;
+			bottom: 0.75rem;
+		}	
+	}
+
+	.button-schedule {
+		&#new-schedule {
+			right: 50%;
+			bottom: 1.125rem;
+			transform: translate(50%, 1.125rem);
+		}
 	}
 }
