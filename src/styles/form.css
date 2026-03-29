@@ -66,7 +66,7 @@
 				}
 			}
 
-			&:has(input[name="telefone"]) {
+			&:has(input[name="telephone"]) {
 				&::before {
 					background: url(../assets/Telephone-icon.svg) no-repeat;
 				}

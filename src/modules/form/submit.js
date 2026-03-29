@@ -3,12 +3,13 @@ import dayjs from "dayjs";
 import { scheduleNew } from "../../services/schedule-new.js";
 import { schedulesDay } from "../schedules/load.js";
 import { toggleNewScheduleWindow } from "./toggle-view-form.js";
+import { updateAvailableHours } from "./available-hours.js";
 
 const form = document.querySelector("form#form-new-schedule");
 
 const tutorName_input = document.getElementById("tutor-name");
 const petName_input = document.getElementById("pet-name");
-const telephone_input = document.getElementById("telefone");
+const telephone_input = document.getElementById("telephone");
 const description_input = document.getElementById("description");
 const selectedDate = document.getElementById("new-schedule-date");
 const selectedHour = document.getElementById("time");
@@ -62,6 +63,7 @@ form.onsubmit = async (event) => {
 
 		// Recarregar os agendamentos
 		await schedulesDay();
+		await updateAvailableHours();
 
 		// Fecha o formulário
 		toggleNewScheduleWindow();

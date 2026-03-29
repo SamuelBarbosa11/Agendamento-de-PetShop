@@ -128,7 +128,7 @@ main {
 				color: var(--content-primary);
 			}
 
-			& .namess {
+			& .names {
 				font: var(--p-sm);
 				color: var(--content-secondary);
 

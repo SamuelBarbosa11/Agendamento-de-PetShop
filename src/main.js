@@ -14,3 +14,5 @@ import "./modules/page-load.js";
 import "./modules/form/submit.js";
 import "./modules/form/toggle-view-form.js";
 import "./modules/form/date-change.js";
+import "./modules/form/telephone-formater.js";
+import "./modules/form/available-hours.js";

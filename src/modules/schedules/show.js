@@ -19,37 +19,34 @@ export function scheduleShow({ dailySchedules }) {
 			scheduleElement.classList.add("schedule");
 
 			const time = document.createElement("h2");
-            time.classList.add("time");
+			time.classList.add("time");
+			time.textContent = dayjs(schedule.when).format("HH:mm");
 
 			const names = document.createElement("p");
-            names.classList.add("names");
-            const petName = document.createElement("strong");
-            petName.classList.add("pet-name");
+			names.classList.add("names");
+			names.textContent = schedule.tutorName;
 
-            names.appendChild(petName);
+			const petName = document.createElement("strong");
+			petName.classList.add("pet-name");
+			petName.textContent = `${schedule.petName} / `;
 
-            const category = document.createElement("div");
-            category.classList.add("category");
+			names.prepend(petName);
+
+			const category = document.createElement("div");
+			category.classList.add("category");
+
+			const descriptionText =
+				schedule.description.length > 50
+					? schedule.description.slice(0, 50) + "..."
+					: schedule.description;
+			category.textContent = descriptionText;
 
 			const cancelButton = document.createElement("button");
 			cancelButton.classList.add("delete-schedule");
-
-			// Adicionar o id do agendamento
-			scheduleElement.setAttribute("data-id", schedule.id);
-			// Adicionando o conteúdo das informações do agendamento
-			time.textContent = dayjs(schedule.when).format("HH:mm");
-			names.textContent = schedule.tutorName;
-			petName.textContent = schedule.petName;
-			category.textContent = schedule.category;
 			cancelButton.textContent = "Remover Agendamento";
 
-			// Adiciona os dados no elemento
+			// Adiciona id no elemento
 			scheduleElement.dataset.id = schedule.id;
-
-			// Exibe nome do tutor e do pet
-			names.textContent = `${schedule.tutorName} / `;
-			petName.textContent = schedule.petName;
-			names.appendChild(petName);
 
 			// Adiciona as informações do agendamento ao elemento
 			scheduleElement.append(time, names, category, cancelButton);
